@@ -126,11 +126,7 @@ I am interested in building AI systems that work reliably under real-world resou
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img alt="Most used languages in public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=barahana25&amp;layout=compact&amp;hide_border=true" height="165">
-  </a>
-</p>
+[![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=barahana25&layout=compact&hide_border=true)](https://github.com/stats-organization/github-stats-extended)
 
 <!-- GitHub Readme Stats is an external service; remove this section if the card is unavailable. -->
 
