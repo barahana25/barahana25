@@ -12,7 +12,7 @@
 
 - **Education:** Kumoh National Institute of Technology (2025.03 – Present)
 - **Major:** Artificial Intelligence Engineering, School of Computer Engineering
-- **GPA:** 4.47 / 4.50 (57 credits, 99.4 / 100)
+- **GPA:** 4.47 / 4.50 (57 credits)
 - **Lab:** IIA Lab — Undergraduate Researcher, Prof. 김성영 (2025.09 – Present)
 - **Research:** Supercomputing Center, Research Project Participant (2026.03 – Present)
 - **Research Interests:** LLMs & RAG, Computer Vision, Edge AI, Distributed Inference, High-Performance Computing, Physics-Informed Neural Networks
